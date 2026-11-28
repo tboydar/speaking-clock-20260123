@@ -15,5 +15,5 @@
  * @property {function(): VoiceInfo[]} getAvailableVoices - 取得可用語音列表
  */
 
-// 為了方便使用，將這些型別匯出
+// 空匯出：讓此檔案被視為 ES module
 export { };

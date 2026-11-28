@@ -28,5 +28,5 @@
  * @property {boolean} enabled - 是否啟用
  */
 
-// 為了方便使用，將這些型別匯出
+// 空匯出：讓此檔案被視為 ES module
 export { };

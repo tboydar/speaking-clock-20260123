@@ -158,7 +158,7 @@ const basePath = import.meta.env.BASE_URL || '/';
 
     <script>
       // ============================================================
-      // MOTIVATIONAL QUOTES - 120 激勵人心的話
+      // MOTIVATIONAL QUOTES - 120 句激勵人心的話
       // ============================================================
 
       const MOTIVATIONAL_QUOTES = [
@@ -350,7 +350,7 @@ const basePath = import.meta.env.BASE_URL || '/';
             utterance.rate = rate;
             utterance.volume = volume;
 
-            // 嘗試選擇台灣中文女生語音
+            // 嘗試選擇台灣中文女聲語音
             const voices = this.synth.getVoices();
             const zhTWVoices = voices.filter(v => v.lang === 'zh-TW' || v.lang === 'zh_TW');
 
@@ -651,7 +651,7 @@ const basePath = import.meta.env.BASE_URL || '/';
             this.healingTimer = null;
           }
 
-          // Return early if healing quotes is disabled
+          // Return early if healing quotes are disabled
           if (!settings.healingEnabled) {
             return;
           }

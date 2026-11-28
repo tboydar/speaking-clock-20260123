@@ -12,7 +12,7 @@
 /**
  * @typedef {Object} TimeRepositoryPort
  * @property {function(): Date} getCurrentTime - 取得目前時間
- * @property {function(Date, string): string} formatTime - 格式化時間
+ * @property {function(Date, '12h' | '24h'): string} formatTime - 格式化時間
  */
 
 /**
